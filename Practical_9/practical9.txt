@@ -1,0 +1,16 @@
+Practical 9
+
+Aim: Write a program to evaluate each of the following equations. (i) V = u + at, (ii) S = ut + 1/2 at^2, (iii) T = 2*a + sqrt(b) + 9c, (iv) H = sqrt(b^2 + p^2).
+
+Description: Translating mathematical formulas into C expressions, operator precedence, float data type, and the math.h library function sqrt() (compile with the -lm option).
+
+Files: practical9.c
+
+Output:
+Enter u, a, t: 10 2 5
+Enter b, c, p: 9 3 12
+
+(i)   V = u + at           = 20.00
+(ii)  S = ut + 1/2 at^2    = 75.00
+(iii) T = 2a + sqrt(b) + 9c = 34.00
+(iv)  H = sqrt(b^2 + p^2)  = 15.00

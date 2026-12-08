@@ -1,0 +1,18 @@
+Practical 24
+
+Aim: Create a program to multiply two matrices using multi-dimensional arrays.
+
+Description: Two-dimensional arrays and three nested loops. Matrix multiplication is possible only when the number of columns of the first matrix equals the number of rows of the second: C[i][j] = sum of A[i][k] * B[k][j].
+
+Files: practical24.c
+
+Output:
+Enter rows and columns of first matrix: 2 3
+Enter rows and columns of second matrix: 3 2
+Enter elements of first matrix:
+1 2 3 4 5 6
+Enter elements of second matrix:
+7 8 9 10 11 12
+Product matrix:
+   58   64
+  139  154

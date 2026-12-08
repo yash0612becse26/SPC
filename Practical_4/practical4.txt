@@ -1,0 +1,19 @@
+Practical 4
+
+Aim: Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Description: Input with scanf(), output with printf() and format specifiers (%s, %d, %f), field width and precision, character arrays for strings, and the address-of operator (&).
+
+Files: practical4.c
+
+Output:
+Enter name: Rahul Sharma
+Enter age: 18
+Enter marks in three subjects: 78 85 92
+
+---------- Student Details ----------
+Name       : Rahul Sharma
+Age        : 18 years
+Marks      : 78.0, 85.0, 92.0
+Total      : 255.0 / 300
+Percentage : 85.00%

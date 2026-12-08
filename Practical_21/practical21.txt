@@ -1,0 +1,16 @@
+Practical 21
+
+Aim: Experiment with auto, static, register, and extern variables.
+
+Description: Storage classes decide the scope, lifetime and default value of a variable. auto: local, created on each call. static: keeps its value between function calls. register: asks the compiler to keep the variable in a CPU register. extern: refers to a global variable defined elsewhere.
+
+Files: practical21.c
+
+Output:
+Calling counter() three times:
+auto a = 1, static s = 1
+auto a = 1, static s = 2
+auto a = 1, static s = 3
+
+globalVar   = 100
+sharedValue = 50

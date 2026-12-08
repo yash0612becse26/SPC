@@ -1,0 +1,12 @@
+Practical 28
+
+Aim: Create a program to add two complex numbers using the concept of structures in C.
+
+Description: A structure with real and imaginary parts represents a complex number; (a + bi) + (c + di) = (a + c) + (b + d)i. A function can take and return structures.
+
+Files: practical28.c
+
+Output:
+Enter real and imaginary part of first number: 3 4
+Enter real and imaginary part of second number: 1 -2
+Sum = 4.0 + 2.0i

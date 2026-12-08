@@ -1,0 +1,17 @@
+Practical 10
+
+Aim: Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Description: Decision making with if, else-if ladder and nested conditions, input validation, and the switch-case statement with break and default for multi-way selection.
+
+Files: practical10.c
+
+Output:
+Enter marks (0-100): 82
+Grade   : B
+Remark  : Excellent
+
+---- run again ----
+Enter marks (0-100): 35
+Grade   : F
+Remark  : Fail

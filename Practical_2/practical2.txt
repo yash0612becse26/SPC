@@ -1,0 +1,10 @@
+Practical 2
+
+Aim: Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+Description: Basic syntax of C, the main() function as the entry point, printf() for output, escape sequence \n, single-line comments (//) and multi-line comments (/* */), and the return value of main().
+
+Files: practical2.c
+
+Output:
+Hello, C!

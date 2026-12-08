@@ -1,0 +1,54 @@
+Practical 7
+
+Aim: Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+Description: Arithmetic, relational, logical (&&, ||, !), assignment (=, +=, -=, *=, /=, %=), increment/decrement (prefix and postfix) and bitwise (&, |, ^, ~, <<, >>) operators. Relational and logical expressions give 1 for true and 0 for false.
+
+Files: practical7.c
+
+Output:
+a = 12, b = 5
+
+--- Arithmetic ---
+a + b = 17
+a - b = 7
+a * b = 60
+a / b = 2
+a % b = 2
+
+--- Relational ---
+a == b : 0
+a != b : 1
+a > b  : 1
+a < b  : 0
+a >= b : 1
+a <= b : 0
+
+--- Logical ---
+(a > 5 && b > 10) : 0
+(a > 5 || b > 10) : 1
+!(a > b)          : 0
+
+--- Assignment ---
+x = a   -> 12
+x += b  -> 17
+x -= 3  -> 14
+x *= 2  -> 28
+x /= 4  -> 7
+x %= 4  -> 3
+
+--- Increment / Decrement ---
+x++ gives 10
+x is now 11
+++x gives 12
+x-- gives 12
+x is now 11
+--x gives 10
+
+--- Bitwise ---
+a & b  = 4
+a | b  = 13
+a ^ b  = 9
+~a     = -13
+a << 1 = 24
+a >> 1 = 6

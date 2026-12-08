@@ -1,0 +1,18 @@
+Practical 8
+
+Aim: Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Description: The conditional (ternary) operator ?: as a compact form of if-else, nested ternary expressions, implicit and explicit type conversion (type casting) between int, float and char.
+
+Files: practical8.c
+
+Output:
+Enter three numbers: 45 78 32
+Maximum = 78
+
+int / int          : 3
+(float) x / y      : 3.50
+(int) 3.99         : 3
+(char) 66          : B
+(int) 'A'          : 65
+(float) 'A'        : 65.0

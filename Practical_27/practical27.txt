@@ -1,0 +1,12 @@
+Practical 27
+
+Aim: Create a program to add two distances in inch & feet using the concept of structures.
+
+Description: Structure with members feet and inch, passing structure members to calculations, and carrying over: 12 inches = 1 foot.
+
+Files: practical27.c
+
+Output:
+Enter first distance (feet inch): 5 8.5
+Enter second distance (feet inch): 3 6.7
+Sum of distances = 9 feet 3.2 inches

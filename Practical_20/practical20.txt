@@ -1,0 +1,18 @@
+Practical 20
+
+Aim: Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+Description: Functions with return values, call by value versus call by reference (pointers), the address (&) and dereference (*) operators used to swap two variables.
+
+Files: practical20.c
+
+Output:
+Enter a number for factorial: 5
+Factorial of 5 = 120
+
+Enter a number to check prime: 17
+17 is a prime number
+
+Enter two numbers to swap: 10 20
+Before swap: a = 10, b = 20
+After swap : a = 20, b = 10

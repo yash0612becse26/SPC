@@ -1,0 +1,12 @@
+Practical 13
+
+Aim: Create a program to count the digits in a number and then print the reverse of the number also.
+
+Description: Digit extraction using the modulus (%) and division (/) operators inside a while loop, counting iterations, and building the reversed number as rev = rev * 10 + digit.
+
+Files: practical13.c
+
+Output:
+Enter a number: 12345
+Number of digits = 5
+Reverse of 12345    = 54321

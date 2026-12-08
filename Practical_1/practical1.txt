@@ -1,0 +1,10 @@
+Practical 1
+
+Aim: Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
+
+Description: Program structure of a C program (header files, main() function, statements ending with a semicolon), the preprocessor directive #include, and the compilation flow: preprocessing, compilation, assembly and linking. The GCC compiler is installed and the program is compiled with "gcc hello.c -o hello" and run with "./hello" (or built and run with F9 in Code::Blocks).
+
+Files: practical1.c
+
+Output:
+Hello, World!

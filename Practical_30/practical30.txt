@@ -1,0 +1,44 @@
+Practical 30
+
+Aim: Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+Description: Strings as null-terminated character arrays, the string.h functions strlen(), strcat(), strcpy() and strcmp(), a do-while loop with a switch-case for the menu, and string reversal. strrev() is not part of standard C (it exists only in some compilers such as MinGW/Code::Blocks), so a user-defined reverse function is used for portability.
+
+Files: practical30.c
+
+Output:
+
+===== String Functions Menu =====
+1. strlen  2. strcat  3. strcpy  4. strcmp  5. strrev  6. Exit
+Enter your choice: 1
+Enter a string: Programming
+Length = 11
+
+===== String Functions Menu =====
+1. strlen  2. strcat  3. strcpy  4. strcmp  5. strrev  6. Exit
+Enter your choice: 2
+Enter two strings: Hello World
+Concatenated string = HelloWorld
+
+===== String Functions Menu =====
+1. strlen  2. strcat  3. strcpy  4. strcmp  5. strrev  6. Exit
+Enter your choice: 3
+Enter a string: Chitkara
+Copied string = Chitkara
+
+===== String Functions Menu =====
+1. strlen  2. strcat  3. strcpy  4. strcmp  5. strrev  6. Exit
+Enter your choice: 4
+Enter two strings: apple mango
+"apple" comes before "mango"
+
+===== String Functions Menu =====
+1. strlen  2. strcat  3. strcpy  4. strcmp  5. strrev  6. Exit
+Enter your choice: 5
+Enter a string: Computer
+Reversed string = retupmoC
+
+===== String Functions Menu =====
+1. strlen  2. strcat  3. strcpy  4. strcmp  5. strrev  6. Exit
+Enter your choice: 6
+Exiting...

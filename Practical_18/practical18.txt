@@ -1,0 +1,16 @@
+Practical 18
+
+Aim: Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+Description: Loops and jump statements: break leaves the loop, continue skips the rest of the current iteration, goto transfers control to a label. The modulus operator is used to test even numbers.
+
+Files: practical18.c
+
+Output:
+(a) First 10 Fibonacci numbers: 0 1 1 2 3 5 8 13 21 34
+
+(b) Enter N: 10
+    Sum of even numbers till 10 = 30
+
+(c) continue skips odd numbers, break stops after 8: 2 4 6 8
+    goto loop: 1 2 3 4 5

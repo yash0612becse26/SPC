@@ -1,0 +1,18 @@
+Practical 5
+
+Aim: Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+Description: Variable declaration and initialisation, data types int, float and char, constants using const and #define, naming conventions (camelCase, snake_case, no keywords, no leading digit), and scope: global, local and block scope with shadowing.
+
+Files: practical5.c
+
+Output:
+College      : Chitkara University
+Age          : 18
+CGPA         : 8.75
+Grade        : A
+PI           : 3.14159
+Total marks  : 450
+Global count : 10
+Inside block, studentAge  = 99
+Outside block, studentAge = 18

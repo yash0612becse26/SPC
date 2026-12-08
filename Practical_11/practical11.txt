@@ -1,0 +1,11 @@
+Practical 11
+
+Aim: Create a program using while loop to print the sum of first n natural numbers.
+
+Description: Looping with the while statement: initialisation, condition and update of the loop variable, and accumulating a running sum.
+
+Files: practical11.c
+
+Output:
+Enter n: 10
+Sum of first 10 natural numbers = 55

@@ -1,0 +1,11 @@
+Practical 19
+
+Aim: Write program to display prime numbers between intervals using function.
+
+Description: User-defined functions: function declaration (prototype), definition and call, passing arguments, returning a value; a number is prime if it has no divisor between 2 and its square root.
+
+Files: practical19.c
+
+Output:
+Enter lower and upper limit: 10 50
+Prime numbers between 10 and 50: 11 13 17 19 23 29 31 37 41 43 47

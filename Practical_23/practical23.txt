@@ -1,0 +1,15 @@
+Practical 23
+
+Aim: Practice while an array of integers is given, find all duplicates in the array.
+
+Description: Arrays and nested loops: each element is compared with the other elements to count its occurrences; an element is reported only once, at its first occurrence.
+
+Files: practical23.c
+
+Output:
+Array: 4 2 7 2 9 4 4 1 7
+
+Duplicate elements:
+4 occurs 3 times
+2 occurs 2 times
+7 occurs 2 times

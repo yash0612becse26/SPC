@@ -1,0 +1,12 @@
+Practical 3
+
+Aim: Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Description: Preprocessor directives (#include, #define), symbolic constants, function-like macros with arguments, and the fact that comments are removed by the preprocessor and therefore have no effect on the output.
+
+Files: practical3.c
+
+Output:
+Value of PI        : 3.14159
+Maximum marks      : 100
+Area (radius 5.0)  : 78.54

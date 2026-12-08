@@ -1,0 +1,27 @@
+Practical 26
+
+Aim: Implement a structure for student details. Store multiple students in an array and display their information.
+
+Description: Structures group variables of different types under one name; an array of structures stores many records; members are accessed with the dot (.) operator.
+
+Files: practical26.c
+
+Output:
+Student 1
+  Enter name  : Aman
+  Enter roll  : 101
+  Enter marks : 85.5
+Student 2
+  Enter name  : Simran
+  Enter roll  : 102
+  Enter marks : 91
+Student 3
+  Enter name  : Karan
+  Enter roll  : 103
+  Enter marks : 76.25
+
+Roll  Name            Marks
+-------------------------------
+101   Aman            85.50
+102   Simran          91.00
+103   Karan           76.25

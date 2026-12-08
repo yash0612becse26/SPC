@@ -1,0 +1,19 @@
+Practical 22
+
+Aim: Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Description: One-dimensional arrays (declaration, input and traversal with loops), calculating total, average, maximum and minimum, and two-dimensional arrays with nested loops for matrix addition.
+
+Files: practical22.c
+
+Output:
+Enter marks of 5 students: 78 85 92 67 88
+Total   = 410
+Average = 82.00
+Highest = 92
+Lowest  = 67
+
+Sum of the two matrices:
+  10  10  10
+  10  10  10
+  10  10  10
